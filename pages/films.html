@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/root.css">
+    <link rel="stylesheet" href="../styles/fonts.css">
+    <title>Films</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="films.html">My Films</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="content2">
+            <!-- GRID GALLERY / HTML -->
+            <!-- <div class="gallery">
+                <img class="activeImage" src="../images/10.jpeg">
+                <img class="active-thumb" src="../images/7.jpeg">
+                <img src="../images/14.jpeg">
+                <img src="../images/4.jpeg">
+                <img src="../images/9.jpeg">
+                <img src="../images/5.jpeg">
+                <img src="../images/6.jpeg">
+                <img src="../images/11.jpeg">
+                <img src="../images/8.jpeg">
+                <img src="../images/12.jpeg">
+                <img src="../images/88.jpeg">
+                <img src="../images/99.jpeg">
+                <img src="../images/16.jpeg">
+                <img src="../images/13.jpeg">
+                <img src="../images/2.jpeg">
+                <img src="../images/1.jpeg">
+                <img src="../images/66.jpeg">
+                <img src="../images/77.jpeg">
+                <img src="../images/10.jpeg">
+            </div> -->
+            <div class="gallery">
+                <img class="activeImage" src="../images/10.jpeg">
+
+                <div class="thumbs">
+                    <img class="active-thumb" src="../images/7.jpeg">
+                    <img src="../images/14.jpeg">
+                    <img src="../images/4.jpeg">
+                    <img src="../images/9.jpeg">
+                    <img src="../images/5.jpeg">
+                    <img src="../images/6.jpeg">
+                    <img src="../images/11.jpeg">
+                    <img src="../images/8.jpeg">
+                    <img src="../images/12.jpeg">
+                    <img src="../images/88.jpeg">
+                    <img src="../images/99.jpeg">
+                    <img src="../images/16.jpeg">
+                    <img src="../images/13.jpeg">
+                    <img src="../images/2.jpeg">
+                    <img src="../images/1.jpeg">
+                    <img src="../images/66.jpeg">
+                    <img src="../images/77.jpeg">
+                    <img src="../images/10.jpeg">
+                </div>
+            </div>
+
+            <div class="titelImages2">
+                <p>2018-2020</p>
+                <p>© Tata Rusetska</p>
+            </div>
+            <div class="titelImages3">
+                <p>2018-2020</p>
+                <p>© Tata Rusetska</p>
+            </div>
+        </div>
+        <script>
+            // GRID GALLERY / JS//
+            // const mainImage = document.querySelector('.activeImage');
+            // const thumbs = document.querySelectorAll('.gallery img:not(.activeImage)');
+
+            // thumbs.forEach(thumb => {
+            //     thumb.addEventListener('click', () => {
+            //         mainImage.src = thumb.src;
+            //         thumbs.forEach(t => t.classList.remove('active-thumb'));
+            //         thumb.classList.add('active-thumb');
+            //     });
+            // });
+            const mainImage = document.querySelector('.activeImage');
+            const thumbs = document.querySelectorAll('.thumbs img');
+
+            thumbs.forEach(thumb => {
+                thumb.addEventListener('click', () => {
+                    mainImage.src = thumb.src;
+                    thumbs.forEach(t => t.classList.remove('active-thumb'));
+                    thumb.classList.add('active-thumb');
+                });
+            });
+        </script>
+    </main>
+    <footer></footer>
+</body>
+
+</html>

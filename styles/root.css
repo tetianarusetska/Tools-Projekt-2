@@ -1,0 +1,9 @@
+:root {
+    --mainColor: black;
+    --secondaryColor: white;
+    --accentColor: #A80D0D;
+    --backgroundColor: #1D1A1D;
+    --textColor1: #B0AEB1;
+    --textColor2: #828082;
+    --mainFont: "Montserrat", sans-serif;
+}
